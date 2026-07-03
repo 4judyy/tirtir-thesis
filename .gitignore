@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+
+# Generated outputs (re-created by running the notebook)
+data/raw/tiktok/*.json
+data/raw/rednote/*
+!data/raw/rednote/.gitkeep
+data/raw/manual_data.csv
+data/processed/*
+!data/processed/.gitkeep
+data/analysis/*
+!data/analysis/.gitkeep
+data/validation/*
+!data/validation/.gitkeep
+figures/*
+!figures/.gitkeep
